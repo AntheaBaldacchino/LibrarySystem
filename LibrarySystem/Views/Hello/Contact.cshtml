@@ -1,0 +1,29 @@
+﻿
+@{
+    ViewBag.Title = "Contact Form";
+}
+
+<form method="post" asp-action="Contact" >
+
+    <label name="name">
+        Name:
+    </label>
+    <input name="name" type="text" required>
+
+    <label name="email">
+        Email:
+    </label>
+    <input name="email" type="email" required />
+
+    <textarea name="message" required></textarea>
+
+    <button name="submit" type="submit">Submit</button>
+
+
+
+</form>
+
+@if (ViewBag.FormSubmit != null)
+{
+    <h1>@ViewBag.FormSubmit</h1>
+}
